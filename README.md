@@ -1,30 +1,27 @@
-<p align="center">
-  <img src="game/img/logoen.webp" alt="ASTREON — The Silence of the Throne" width="420">
-</p>
+<div align="center">
 
-<p align="center">
-  <em>Rebuild the broken seals. Master the runes. Face the fallen guardians.</em>
-</p>
+<img src="game/img/logoen.webp" alt="ASTREON — The Silence of the Throne logo" width="260" />
 
-<p align="center">
-  🇬🇧 English · <a href="README.fr.md">🇫🇷 Français</a>
-</p>
+# ASTREON
 
-<p align="center">
-  <a href="https://astreon.freedev.app/"><b>▶ Play on the website</b></a> ·
-  <a href="https://daryziel.itch.io/astreon"><b>itch.io</b></a>
-</p>
+**Dark fantasy tactical puzzle RPG in the browser: rebuild the broken seals, master the runes, face the fallen guardians.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/genre-Tactical%20Puzzle%20RPG-1f4f8f" alt="Tactical Puzzle RPG">
-  <img src="https://img.shields.io/badge/WordPress-6.0%2B-21759b?logo=wordpress&logoColor=white" alt="WordPress 6.0+">
-  <img src="https://img.shields.io/badge/PHP-8.0%2B-777bb4?logo=php&logoColor=white" alt="PHP 8.0+">
-  <img src="https://img.shields.io/badge/languages-EN%20%7C%20FR-d4a24c" alt="English and French">
-</p>
+[![Play](https://img.shields.io/badge/Play-Online-28CAFF?style=for-the-badge&labelColor=11151C&logo=googlechrome&logoColor=white)](https://astreon.freedev.app/)
+[![Platform](https://img.shields.io/badge/Platform-Web%20browser-29B6F6?style=for-the-badge&labelColor=11151C&logo=html5&logoColor=white)](https://astreon.freedev.app/)
+[![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759B?style=for-the-badge&labelColor=11151C&logo=wordpress&logoColor=white)](https://wordpress.org/)
+[![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&labelColor=11151C&logo=php&logoColor=white)](https://www.php.net/)
 
-<p align="center">
-  <img src="game/img/background.webp" alt="The world of Astreon" width="100%">
-</p>
+🇬🇧 **English** • [🇫🇷 Français](README.fr.md) • [▶ Play online](https://astreon.freedev.app/) • [🎮 itch.io](https://daryziel.itch.io/astreon)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="game/img/background.webp" alt="The world of Astreon" width="820" />
+</div>
+
+---
 
 **ASTREON** is a dark fantasy **tactical puzzle RPG** played in the browser. Runic match-3 battles meet heroes, skills and boss fights. This repository contains the complete **WordPress theme** that hosts the game: home page, player accounts, cloud saves, item catalog and the game itself.
 
@@ -176,3 +173,11 @@ Each hero has their own element, three base skills, a passive and unlockable ski
 ---
 
 <p align="center"><em>The Rune-Heart is silent. Will you wake it?</em></p>
+
+---
+
+## 👤 Author
+
+Developed by **Jessy JONKISZ**
+- GitHub: [@Jessy-JNKZ](https://github.com/Jessy-JNKZ)
+- X (Twitter): [@JNKZJessy](https://x.com/JNKZJessy)
